@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+transformers
+torch
+python-dotenv
+accelerate
+huggingface_hub
+sentencepiece
